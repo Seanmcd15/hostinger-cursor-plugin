@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
-# Cloud Agent install step for the Hostinger Cursor plugin.
+# Local/Cloud-Agent equivalent of the dashboard-managed install command.
 #
 # This repository has no package manifest: its development workflow is a set of
 # Node scripts (see README "Development") plus a shellcheck lint of the commit
 # hook, mirroring .github/workflows/ci.yml. Node 22 is already present in the
 # base image, so the only missing toolchain is shellcheck.
+#
+# Cloud Agent environments for this repo are dashboard-managed (not a committed
+# .cursor/environment.json, which would override the dashboard). Keep this
+# script in sync with that install command.
 #
 # Idempotent: it no-ops when shellcheck is already installed.
 set -euo pipefail
